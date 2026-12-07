@@ -35,6 +35,6 @@ function pmpro_sla_admin_scripts( $hook ) {
 
 	wp_register_script( 'selectWoo', plugins_url( 'js/selectWoo.full.js', __FILE__ ), array( 'jquery' ), '1.0.4' );
 	wp_enqueue_script( 'selectWoo' );
-	wp_register_style( 'selectWooCSS', plugins_url( 'css/selectWoo.css', __FILE__ ) );
+	wp_register_style( 'selectWooCSS', plugins_url( 'css/selectWoo.css', __FILE__ ), array(), '1.0.4' );
 	wp_enqueue_style( 'selectWooCSS' );
 }

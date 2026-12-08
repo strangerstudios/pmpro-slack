@@ -2,8 +2,8 @@
 Contributors: strangerstudios, nikv, dlparker1005
 Tags: paid memberships pro, pmpro, slack, notifications
 Requires at least: 5.6
-Tested up to: 7.1
-Stable tag: 1.2
+Tested up to: 7.2
+Stable tag: 1.2.1
 
 Slack integration for the Paid Memberships Pro plugin
 
@@ -29,6 +29,13 @@ Please post it in the issues section of GitHub and we'll fix it as soon as we ca
 Please visit our premium support site at http://www.paidmembershipspro.com for more documentation and our support forums.
 
 == Changelog ==
+= 1.2.1 - 2026-12-08 =
+* BUG FIX: Fixed the Settings link on the Plugins page and the activation notice not appearing. #16 (@dparker1005)
+* BUG FIX: Checkout notifications now use the site's currency format instead of always showing "$". #17 (@dparker1005)
+* BUG FIX: Slack request errors are now written to the PHP error log instead of being printed into the page during checkout, gateway webhooks and cron, and rejected webhook requests (for example, a revoked webhook) are now logged too. #18 (@dparker1005)
+* BUG FIX: Fixed selectWoo assets not loading on sites with a non-standard plugins directory, and limited them to the settings page. #19 (@dparker1005)
+* BUG FIX: Fixed Slack notifications breaking when a level name or user name contains "&" or "+". #20 (@dparker1005)
+
 = 1.2 - 2026-11-19 =
 * FEATURE: Added settings to send Slack notifications when a membership expires or is cancelled, alongside the existing checkout notification. #15 (@dparker1005)
 

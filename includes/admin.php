@@ -47,7 +47,7 @@ function pmprosla_plugin_action_links( $links ) {
 	$new_links = array();
 	if ( current_user_can( 'manage_options' ) ) {
 		$new_links = array(
-			'<a href="' . get_admin_url( null, 'options-general.php?page=pmprosla' ) . '">' . __( 'Settings', 'pmpro-slack' ) . '</a>',
+			'<a href="' . esc_url( get_admin_url( null, 'options-general.php?page=pmprosla' ) ) . '">' . esc_html__( 'Settings', 'pmpro-slack' ) . '</a>',
 		);
 	}
 	return array_merge( $new_links, $links );

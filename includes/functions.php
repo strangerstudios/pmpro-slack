@@ -142,9 +142,9 @@ function pmprosla_send_message( $title, $details ) {
 			),
 		),
 	);
-	$output   = 'payload=' . wp_json_encode( $payload );
+	// Pass the body as an array so WordPress URL-encodes it; a raw string would break on "&" or "+" in names.
 	$response = wp_remote_post( $options['webhook'], array(
-		'body' => $output,
+		'body' => array( 'payload' => wp_json_encode( $payload ) ),
 	) );
 	if ( is_wp_error( $response ) ) {
 		// Log the error instead of printing it into the request that triggered the notification.

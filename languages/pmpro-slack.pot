@@ -2,40 +2,40 @@
 # This file is distributed under the GNU GPLv2+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Slack Integration 1.2\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-19T16:24:21+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-08T16:56:38+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Slack Integration 1.2.1\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-slack\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-slack.php
+#: pmpro-slack.php:3
 msgid "Paid Memberships Pro - Slack Integration"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-slack.php
+#: pmpro-slack.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/pmpro-slack-integration/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-slack.php
+#: pmpro-slack.php:5
 msgid "Configure Slack notifications for the Paid Memberships Pro plugin."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-slack.php
+#: pmpro-slack.php:6
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-slack.php
+#: pmpro-slack.php:7
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
@@ -44,30 +44,24 @@ msgstr ""
 msgid "Thank you for activating. <a href=\"%s\">Visit the settings page</a> to get started with the Slack Integration Add On."
 msgstr ""
 
-#: includes/admin.php:49
+#: includes/admin.php:50
 msgid "Settings"
 msgstr ""
 
-#: includes/admin.php:65
+#: includes/admin.php:66
 msgid "View Documentation"
 msgstr ""
 
-#: includes/admin.php:65
+#: includes/admin.php:66
 msgid "Docs"
 msgstr ""
 
-#: includes/admin.php:66
+#: includes/admin.php:67
 msgid "Visit Customer Support Forum"
 msgstr ""
 
-#: includes/admin.php:66
+#: includes/admin.php:67
 msgid "Support"
-msgstr ""
-
-#. translators: %s: error message returned from the Slack webhook request.
-#: includes/functions.php:153
-#, php-format
-msgid "Something went wrong: %s"
 msgstr ""
 
 #: includes/settings.php:15
